@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?logo=openjdk&logoColor=white)
 ![Repo Size](https://img.shields.io/github/repo-size/luiza-00/atv_compilador)
 ![I/O](https://img.shields.io/badge/I%2FO-.262%20%E2%86%92%20.LEX%20%2F%20.TAB-informational)
-![Status]([https://img.shields.io/badge/Status-Concluido-brightgreen)
+![Status](https://img.shields.io/badge/Status-Concluido-brightgreen)
 
 ## 📌 Índice
 - [Sobre o Projeto](#sobre-o-projeto)
